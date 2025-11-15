@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "Short String",
+      "text": "ABABCABABA",
+      "pattern": "ABABA"
+    },
+    {
+      "name": "Medium String",
+      "text": "The quick brown fox jumps over the lazy dog. The fox is quick and clever. The quick fox runs fast. Fox hunting is popular but the fox is smart.",
+      "pattern": "fox"
+    },
+    {
+      "name": "Long String",
+      "text": "In computer science, algorithm design and analysis is fundamental. The algorithm we study is the Knuth-Morris-Pratt algorithm. This algorithm is efficient for pattern matching. Many algorithm researchers have contributed to string matching algorithms. Algorithm efficiency depends on proper data structure selection. The time complexity of an algorithm is crucial for performance. Space complexity should also be considered when choosing an algorithm. Pattern matching algorithms are used in text editors and search engines. Algorithm design continues to evolve with new techniques. Algorithm optimization is an ongoing field of research. Every algorithm has trade-offs between time and space complexity. The study of algorithms remains central to computer science education. Modern algorithm implementations focus on practical performance. Algorithm analysis helps predict real-world behavior.",
+      "pattern": "algorithm"
+    }
+  ]
+}
