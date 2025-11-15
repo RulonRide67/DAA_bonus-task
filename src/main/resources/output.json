@@ -1,0 +1,47 @@
+[
+  {"matchesCount":1,
+    "patternLength":5,
+    "matchPositions": [5],
+   
+    "textLength":10,
+    "preprocessingTimeMs":0.0025,
+    "preprocessingTimeNs":2500,
+    "lpsArray": [0,0,1,2,3],
+   
+    "totalTimeNs":8401,
+    "totalTimeMs":0.008401,
+    "searchTimeMs":0.005901,
+    "comparisons":15,
+    "searchTimeNs":5901,
+    "testName":"Short String"},
+{"matchesCount":4,
+    "patternLength":3,
+    "matchPositions": [16,49,84,130],
+   
+    "textLength":143,
+    "preprocessingTimeMs":5.0E-4,
+    "preprocessingTimeNs":500,
+    "lpsArray": [0,0,0],
+   
+    "totalTimeNs":11900,
+    "totalTimeMs":0.0119,
+    "searchTimeMs":0.0114,
+    "comparisons":145,
+    "searchTimeNs":11400,
+    "testName":"Medium String"},
+{"matchesCount":12,
+    "patternLength":9,
+    "matchPositions": [21,71,116,132,182,240,343,441,469,645,718,783],
+   
+    "textLength":894,
+    "preprocessingTimeMs":7.01E-4,
+    "preprocessingTimeNs":701,
+    "lpsArray": [0,0,0,0,0,0,0,0,0],
+   
+    "totalTimeNs":71600,
+    "totalTimeMs":0.0716,
+    "searchTimeMs":0.070899,
+    "comparisons":902,
+    "searchTimeNs":70899,
+    "testName":"Long String"}
+]
